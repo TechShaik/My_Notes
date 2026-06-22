@@ -1,0 +1,305 @@
+Why will you choose Spring Boot over Spring Framework ?
+What all spring boot starter you have used or what all module you have worked on ?
+How will you run your Spring Boot application ?
+What is the purpose of the @SpringBootApplication annotation in a Spring Boot application ?
+can I directly use @EnableAutoConfiguration ,@ComponentScan & @Configuration annotation in my main class , instead of using
+@SpringBootApplication annotation , if yes will my application work as expected ?
+What is Auto configuration in spring boot ?
+How can you disable a specific auto-configuration class in Spring Boot ?
+How can you customize the default configuration in Spring Boot ?
+How Spring boot run() method works internally ?
+What is Command line runner in spring boot ?
+ 
+Can you explain the purpose of Stereotype annotations in the Spring Framework ?
+How can you define bean in spring framework ?
+What is dependency injection ?
+How many ways we can perform dependency injection in spring or spring boot ?
+where you would choose to use setter injection over constructor injection, and vice versa ?
+Can you provide an example of a real-world use case where @PostConstruct is particularly useful?
+How can we dynamically load values in a Spring Boot application?
+Can you explain the key differences between YML and properties files, and in what scenarios you might prefer one format over the other?
+What is the difference between yml & YAML ?
+If I will configure same values in both properties then which value will be load in spring boot OR Who will load first properties or yml file ?
+How to load External Properties in Spring Boot ?
+How to map or bind config properties to java Object ?
+ 
+How will you resolve bean dependency ambiguity ?
+Can we avoid this dependency ambiguity without using @Qualifier ?
+What is bean scope & Can you explain different type of bean scope ?
+How to define custom bean scope ?
+Can you provide a few real-time use cases for when to choose Singleton scope and Prototype scope ?
+can we inject prototype bean in singleton bean ? if yes what will happen if we inject prototype bean in singleton bean ?
+What is the difference between spring singleton and plain singleton ?
+What is the purpose of the BeanPostProcessor interface in Spring, and how can you use it to customize bean initialization and destruction?
+ 
+Have you worked on Restful webservices ? If yes What all HTTP methods have you used in your project ?
+How can you specify the HTTP method type for your REST endpoint?
+Scenario : Can you design a rest endpoint , Assume that you have a Product database, and your task is to create an API to filter a list of products by productType ?
+Scenario : Design endpoints in a way that takes “productType” as input. If the user provides this input, the endpoint should filter products based on the specified condition. If “productType” is not provided, the endpoint should return all the products. ?
+What is the difference between @PathVariable & @RequestParam ?
+Why did you use @RestController why not @Controller ?
+How can we deserialize a JSON request payload into an object within a Spring MVC controller ?
+Can we perform update operation in POST http method if yes then why do we need Put Mapping or put http method?
+Can we pass Request Body in GET HTTP Method ?
+How can we perform content negotiation (XML/JSON) in Rest endpoint ?
+What all status code you have observed in your application ?
+How can you customize the status code for your endpoint ?
+How can you enable cross origin ?
+How can you upload a file in spring ?
+How do you maintain versioning for your REST API?
+How will you document your rest API ?
+How can you hide certain REST endpoints to prevent them from being exposed externally?
+How will you consume restful API ?
+ 
+How will you handle exceptions in your project ?
+How can you avoid defining handlers for multiple exceptions, or what is the best practice for handling exceptions ?
+How will you validate or sanitise your input payload ?
+How can you populate validation error message to the end users ?
+How can you define custom bean validation ?
+use case : let’s say you find a bug in production environment and now you want to debug that scenario ,How can you do that from your local ?
+How can you enable a specific environment without using profiles? OR what is the alternative to profiles to achieving same use case ?
+What is the difference between @Profile & @ConditioOnXXX ?
+What is AOP ?
+What is pointcut & join Points in AOP ?
+What are different type of advice ?
+use case — can I use AOP to evaluate performance of a method or is this possible to design a logging framework to capture request and response body of a method ?
+ 
+How does your application interact with the database and which frameworks are you using?
+Why is it important to configure a physical naming strategy?
+What are the key benefits of using Spring Data JPA ?
+What are the differences between Hibernate, JPA, and Spring Data JPA?
+How can you connect multiple databases or data sources in a single application?
+What are the different ways to define custom queries in Spring Data JPA ?
+Can you provide example to find results based on some range
+Ex 1 : Find list of employees whose age in between 30 lakh to 35 lakh
+Ex 2 : find avg salary of employees in an organization
+8. How will you define entity relationships or association mapping in Spring Data JPA?
+(Use Case: Consider an e-commerce application where each customer can have multiple orders. Here, a Customer entity can be associated with multiple Order entities.)
+9. Is this possible to execute Join query in Spring Data JPA ? If yes, how can you add some insights ?
+10. How will you implement pagination & Sorting in Spring Data JPA ?
+ 
+ 
+ 
+this all springboot
+ 
+ i will sent now microservices
+ 
+1. What are microservices?
+Microservices is an architectural style where an application is built as a collection of small, independent services that communicate over lightweight protocols like HTTP or messaging queues. Each service focuses on a specific business capability, ensuring loose coupling and high cohesion.
+2. What are the key features of microservices architecture?
+Decentralized governance: Independent teams for development.
+Componentization: Each service is a component.
+Flexibility in technology: Services can use different tech stacks.
+Scalability: Services can scale independently.
+Resilience: Faults are isolated.
+3. How do microservices communicate with each other?
+Microservices communicate through:
+Synchronous communication: HTTP/REST APIs, gRPC.
+Asynchronous communication: Message brokers like RabbitMQ, Kafka, or JMS.
+4. How do you handle service discovery in microservices?
+Service discovery is implemented using tools like:
+Client-side discovery: Services register with a service registry (e.g., Eureka, Consul).
+Server-side discovery: Services register, and the API Gateway resolves requests using a registry.
+5. What is the role of an API Gateway in microservices?
+API Gateways handle:
+Routing requests to appropriate services.
+Load balancing.
+Authentication and authorization.
+Caching and monitoring.
+Examples: Spring Cloud Gateway, Kong, NGINX.
+6. How do you handle distributed transactions in microservices?
+Using SAGA patterns, such as:
+Choreography: Events trigger local transactions.
+Orchestration: A central controller manages transaction states.
+Tools like Camunda and Axon can help manage SAGA workflows.
+7. What challenges arise in microservices testing?
+Service dependencies: Hard to isolate services.
+Data consistency: Distributed systems lead to eventual consistency.
+Integration testing: Requires mock services.
+Performance: Monitoring inter-service latency.
+8. What is eventual consistency? How is it handled?
+In distributed systems, eventual consistency means all data replicas will synchronize over time. It’s achieved through:
+Event-driven architecture: Using Kafka, RabbitMQ.
+CQRS: Separating command and query models.
+9. How do you ensure fault tolerance in microservices?
+Retry mechanisms: Retry failed calls.
+Circuit breakers: Using libraries like Hystrix, Resilience4j.
+Fallbacks: Provide default responses.
+Bulkheads: Isolate resources for critical services.
+10. How do you handle inter-service communication failure?
+Implement timeouts and retries.
+Use circuit breakers.
+Implement fallback mechanisms.
+11. What is the role of Docker and Kubernetes in microservices?
+Docker: Containerizes microservices for consistency across environments.
+Kubernetes: Orchestrates and manages containers, ensuring scaling, high availability, and load balancing.
+12. How do you ensure security in microservices?
+Authentication and authorization: Use OAuth 2.0 and JWT.
+API Gateway: Centralized security policies.
+Secure communication: Use HTTPS and mutual TLS.
+Secrets management: Use tools like Vault.
+13. What are sidecars in microservices?
+Sidecars are helper containers that run alongside main service containers to handle cross-cutting concerns like logging, monitoring, and security.
+14. What is service mesh?
+A service mesh (e.g., Istio, Linkerd) is a dedicated infrastructure layer that handles inter-service communication, security, and observability.
+15. How do you monitor microservices?
+Tools: Prometheus, Grafana, ELK stack, Jaeger, Zipkin.
+Metrics: CPU, memory, request latency, error rates.
+16. How do you deploy microservices?
+Containerized deployments: Docker + Kubernetes.
+CI/CD pipelines: Tools like Jenkins, GitHub Actions.
+Canary deployments: Gradual release to a subset of users.
+Blue-Green deployments: Parallel environments.
+17. What is DDD (Domain-Driven Design) in microservices?
+DDD emphasizes creating services around business domains with clearly defined boundaries, ensuring better modularity and separation.
+18. How do you handle data sharing between microservices?
+Database per service: Services have their own databases.
+Event-driven communication: Use events to share updates.
+API queries: Services expose read-only APIs.
+19. What are idempotent operations in microservices?
+An idempotent operation produces the same result no matter how many times it’s executed (e.g., DELETE request in REST).
+20. How do you manage configuration in microservices?
+Externalized configurations: Using tools like Spring Cloud Config or Consul.
+Environment-specific settings: Separate configurations per environment.
+21. What is bounded context in microservices?
+A bounded context is a DDD concept where each microservice owns a well-defined business area to avoid overlaps and dependencies.
+22. How do you handle versioning in REST APIs?
+URI versioning: /v1/resource.
+Header versioning: Accept: application/vnd.api.v1+json.
+Query parameters: ?version=1.
+23. What are anti-patterns in microservices?
+Shared database: Coupling between services.
+Over-engineering: Adding microservices unnecessarily.
+Too fine-grained services: Leads to performance issues.
+24. What is the 12-factor app methodology?
+Guidelines for building scalable and portable applications, covering aspects like configuration, logging, dependency management, and disposability.
+25. What is a distributed log aggregator, and why is it used?
+A distributed log aggregator collects logs from all microservices. Tools like the ELK stack and Fluentd are used for centralized logging and troubleshooting.
+ 
+ 
+1. Basic Multithreading Questions
+What is a thread in Java?
+What are the different ways to create a thread in Java?
+What is the difference between Thread class and Runnable interface?
+What is the difference between start() and run() methods in Java?
+Can you call the run() method directly instead of start()?
+What is the life cycle of a thread in Java?
+What is the difference between user threads and daemon threads?
+How do you set a thread as a daemon thread in Java?
+What is the purpose of the Thread.sleep() method?
+What is the difference between Thread.sleep() and Thread.yield()?
+
+2. Thread Synchronization Questions
+What is thread synchronization in Java?
+Why is synchronization necessary in multithreading?
+What is the synchronized keyword in Java?
+What is the difference between synchronized methods and synchronized blocks?
+What is a race condition in multithreading?
+What is a deadlock in Java? How can you avoid it?
+What is the volatile keyword in Java? How is it different from synchronized?
+What is the ThreadLocal class in Java? How does it work?
+What is the difference between wait(), notify(), and notifyAll() methods?
+What is the join() method in Java? How does it work?
+
+3. Concurrency Utilities (java.util.concurrent) Questions
+What is the java.util.concurrent package in Java?
+What is the difference between Executor, ExecutorService, and Executors?
+What is a Callable in Java? How is it different from Runnable?
+What is a Future in Java? How is it used?
+What is the difference between Future and CompletableFuture?
+What is a ThreadPoolExecutor? How does it work?
+What is a ScheduledExecutorService? How is it used?
+What is a CountDownLatch in Java? How does it work?
+What is a CyclicBarrier in Java? How is it different from CountDownLatch?
+What is a Semaphore in Java? How is it used?
+What is a ReentrantLock in Java? How is it different from synchronized?
+What is the ReadWriteLock interface in Java? How does it work?
+What is the BlockingQueue interface in Java? What are its implementations?
+What is the ConcurrentHashMap in Java? How is it different from HashMap?
+What is the ForkJoinPool in Java? How does it work?
+
+4. Advanced Multithreading Questions
+What is the ThreadGroup class in Java? How is it used?
+What is the ThreadFactory interface in Java? How is it used?
+What is the difference between wait() and sleep() in Java?
+What is the Thread.interrupt() method? How does it work?
+What is the Thread.stop() method? Why is it deprecated?
+What is the Thread.destroy() method? Why is it deprecated?
+What is the Thread.holdsLock() method? How is it used?
+What is the Thread.setPriority() method? How does it work?
+What is the Thread.setUncaughtExceptionHandler() method? How is it used?
+What is the Thread.getAllStackTraces() method? How is it used?
+
+
+10. Miscellaneous Questions
+What is the difference between concurrency and parallelism?
+What is the difference between a process and a thread?
+What is the difference between green threads and native threads?
+What is the difference between context switching and thread scheduling?
+What is the difference between fair and unfair locking?
+What is the difference between green threads and native threads?
+What is the difference between context switching and thread scheduling?
+What is the difference between fair and unfair locking?
+What is the ThreadGroup class? How is it used?
+What is the ThreadFactory interface? How is it used to customize thread creation?
+What is the Thread.interrupt() method? How does it work?
+What is the Thread.stop() method? Why is it deprecated?
+What is the Thread.destroy() method? Why is it deprecated?
+
+11. Advanced Synchronization and Locking
+What is the difference between intrinsic locks (synchronized) and explicit locks (ReentrantLock)?
+What is a ReadWriteLock? How does it improve performance in read-heavy applications?
+What is a StampedLock? How is it different from ReadWriteLock?
+What is the tryLock() method in ReentrantLock? How is it used?
+What is the Condition interface in Java? How is it used with ReentrantLock?
+What is the difference between fair and non-fair locking modes in ReentrantLock?
+What is the LockSupport class in Java? How is it used?
+What is the difference between Lock and synchronized in terms of flexibility and performance?
+12. Concurrency Utilities and Advanced Concepts
+
+What is the ForkJoinPool framework in Java? How does it work?
+What is the difference between RecursiveTask and RecursiveAction in the ForkJoin framework?
+What is the CompletableFuture class in Java? How is it used for asynchronous programming?
+What is the difference between CompletableFuture and Future?
+What is the CompletionStage interface in Java? How is it used?
+What is the Executors class in Java? What are its commonly used factory methods?
+What is the difference between newCachedThreadPool() and newFixedThreadPool()?
+What is the ScheduledThreadPoolExecutor? How is it used for scheduling tasks?
+What is the ThreadFactory interface? How is it used to customize thread creation?
+What is the Callable interface? How is it different from Runnable?
+What is the FutureTask class in Java? How is it used?
+
+13. Thread Safety and Immutability
+What is an immutable object? How does it help in achieving thread safety?
+How do you design an immutable class in Java?
+What is the difference between shallow immutability and deep immutability?
+What is the final keyword in Java? How does it contribute to thread safety?
+What is the Collections.unmodifiableList() method? How is it used to create immutable collections?
+What is the difference between Collections.synchronizedList() and CopyOnWriteArrayList?
+What is the CopyOnWriteArrayList class? How does it achieve thread safety?
+What is the ConcurrentHashMap class? How does it achieve thread safety?
+What is the difference between ConcurrentHashMap and Hashtable?
+What is the ConcurrentSkipListMap class? How is it used?
+
+14. Thread Communication and Coordination
+What is the wait() method in Java? How does it work?
+What is the notify() method in Java? How does it work?
+What is the notifyAll() method in Java? How does it work?
+What is the difference between notify() and notifyAll()?
+What is the join() method in Java? How does it work?
+What is the CountDownLatch class? How is it used for thread coordination?
+What is the CyclicBarrier class? How is it different from CountDownLatch?
+What is the Phaser class in Java? How is it used for advanced thread coordination?
+What is the Exchanger class in Java? How is it used for thread communication?
+What is the BlockingQueue interface? What are its implementations?
+
+15. Thread Pools and Executors
+What is a thread pool? Why is it used in multithreaded applications?
+What is the difference between newCachedThreadPool() and newFixedThreadPool()?
+What is the ThreadPoolExecutor class? How is it used to create custom thread pools?
+What are the core pool size, maximum pool size, and keep-alive time in ThreadPoolExecutor?
+What is the ScheduledExecutorService? How is it used for scheduling tasks?
+What is the difference between schedule(), scheduleAtFixedRate(), and scheduleWithFixedDelay()?
+What is the ForkJoinPool? How is it used for parallel task execution?
+What is the difference between ForkJoinPool and ThreadPoolExecutor?
+What is the WorkStealingPool in Java? How does it work?
